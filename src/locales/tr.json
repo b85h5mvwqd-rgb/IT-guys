@@ -1,0 +1,117 @@
+{
+  "common": {
+    "appName": "SwissMate",
+    "createTournament": "Turnuva Oluştur",
+    "viewPublic": "Genel Sayfayı Görüntüle",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "confirm": "Emin misiniz?",
+    "back": "Geri",
+    "status": "Durum",
+    "draft": "Taslak",
+    "ongoing": "Devam Ediyor",
+    "finished": "Bitti",
+    "loading": "Yükleniyor...",
+    "errorNotFound": "Turnuva bulunamadı",
+    "shareLink": "Bağlantıyı Paylaş",
+    "linkCopied": "Bağlantı kopyalandı!"
+  },
+  "home": {
+    "subtitle": "Ücretsiz İsviçre Sistemi Satranç Turnuva Yöneticisi",
+    "heroTitle": "İsviçre Performansı, Mat Konforu.",
+    "heroDesc": "Ücretsiz, profesyonel kalitede İsviçre sistemi turnuva yöneticisi. Saniyeler içinde oyuncu oluşturun, turları hazırlayın ve canlı sıralamaları paylaşın.",
+    "feat1Title": "Kolay Yönetim",
+    "feat1Desc": "Sezgisel arayüzümüzle oyuncuları hızlıca ekleyin, reytingleri düzenleyin ve kulüp bağlantılarını yönetin.",
+    "feat2Title": "İsviçre Eşleşmesi",
+    "feat2Desc": "Renkleri dengeleyen ve adil rekabet için tekrar eşleşmeleri önleyen otomatik İsviçre eşleşme algoritması.",
+    "feat3Title": "Canlı Sıralamalar",
+    "feat3Desc": "Paylaşılabilir bağlantılar, oyuncuların mevcut tur eşleşmelerini ve gerçek zamanlı sıralamaları telefonlarından kontrol etmelerini sağlar.",
+    "promoTitle": "Başarılı bir turnuva için ihtiyacınız olan her şey.",
+    "promo1Title": "Buchholz Eşitlik Bozma",
+    "promo1Desc": "Rakip performansına dayalı Buchholz puanlarının otomatik hesaplanması.",
+    "promo2Title": "Mobil Uyumlu",
+    "promo2Desc": "Duyarlı tasarım, etkinlik sırasında tabletlerde ve akıllı telefonlarda mükemmel çalışır.",
+    "promo3Title": "Tek Tıkla Dışa Aktarma",
+    "promo3Desc": "Yazdırmak için PDF veya derin analiz için CSV olarak final sıralamalarını indirin.",
+    "promo4Title": "Önce Gizlilik",
+    "promo4Desc": "Veriler yerel olarak tarayıcınızda saklanır. Başlamak için hesap gerekmez."
+  },
+  "admin": {
+    "dashboardTitle": "Turnuvalar",
+    "dashboardDesc": "Aktif ve geçmiş etkinliklerinizi yönetin",
+    "noTournaments": "Henüz turnuva yok",
+    "startFirst": "İlk etkinliğinizi oluşturarak başlayın",
+    "playerCount": "{{count}} Oyuncu",
+    "deleteConfirm": "Bu turnuvayı silmek istediğinizden emin misiniz? Tüm veriler kaybolacak.",
+    "createForm": {
+      "title": "Turnuva Oluştur",
+      "name": "Turnuva Adı",
+      "location": "Konum",
+      "date": "Tarih",
+      "rounds": "Tur Sayısı",
+      "timeControl": "Zaman Kontrolü",
+      "submit": "Turnuva Oluştur"
+    }
+  },
+  "tournament": {
+    "tabs": {
+      "info": "Bilgi",
+      "players": "Oyuncular",
+      "rounds": "Turlar",
+      "standings": "Sıralama"
+    },
+    "info": {
+      "roundsCount": "Turlar",
+      "tc": "Zaman Kontrolü",
+      "tiebreak": "Eşitlik Bozma Sistemi",
+      "startRound1": "1. Turu Başlat",
+      "pairingNote": "Eşleşme algoritması reytinge göre otomatik sıralama yapacaktır."
+    },
+    "players": {
+      "addTitle": "Oyuncu Ekle",
+      "nameLabel": "Oyuncu Adı",
+      "ratingLabel": "Reyting (Opsiyonel)",
+      "clubLabel": "Kulüp (Opsiyonel)",
+      "addBtn": "Oyuncu Ekle",
+      "noPlayers": "Henüz oyuncu eklenmedi.",
+      "total": "Toplam {{count}} oyuncu",
+      "removeConfirm": "Turnuva başladıktan sonra oyuncular silinemez.",
+      "deletePlayerConfirm": "Oyuncu silinsin mi?"
+    },
+    "rounds": {
+      "notStarted": "Turnuva başlamadı",
+      "startInstruction": "İlk turu başlatmak için Bilgi sekmesine gidin.",
+      "roundTitle": "Tur {{number}}",
+      "nextBtn": "Sonraki Tur",
+      "finishBtn": "Turnuvayı Bitir",
+      "resultsMissing": "Lütfen önce tüm sonuçları girin.",
+      "bye": "BAY (+1)"
+    },
+    "standings": {
+        "rank": "Sıra",
+        "player": "Oyuncu",
+        "rating": "Reyting",
+        "score": "Puan",
+        "bh": "BH",
+        "wins": "Galibiyet",
+        "gp": "Maç",
+        "exportPdf": "PDF Dışa Aktar",
+        "exportCsv": "CSV Dışa Aktar"
+    },
+    "reports": {
+        "roundResults": "Tur Sonuçları",
+        "board": "Masa",
+        "white": "Beyaz",
+        "black": "Siyah",
+        "result": "Sonuç",
+        "score": "Puan",
+        "generatedAt": "{{date}} tarihinde oluşturuldu",
+        "topStandings": "Tur Sonrası Sıralama",
+        "printRound": "Turu Yazdır",
+        "exportPdf": "PDF Dışa Aktar",
+        "officialReport": "Resmi Tur Raporu"
+    }
+  }
+}

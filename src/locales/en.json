@@ -1,0 +1,146 @@
+{
+  "common": {
+    "appName": "SwissMate",
+    "createTournament": "Create Tournament",
+    "viewPublic": "View Public Page",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Are you sure?",
+    "back": "Back",
+    "status": "Status",
+    "draft": "Draft",
+    "ongoing": "Ongoing",
+    "finished": "Finished",
+    "loading": "Loading...",
+    "errorNotFound": "Tournament not found",
+    "shareLink": "Share Public Link",
+    "linkCopied": "Link copied to clipboard!",
+    "access": "Access",
+    "search": "Search"
+  },
+  "access": {
+    "title": "Enter Tournament",
+    "desc": "Enter the access code provided by the organizer",
+    "placeholder": "e.g. SWM-9284",
+    "button": "Enter Tournament",
+    "orSearch": "Or find public tournaments",
+    "invalid": "Invalid access code"
+  },
+  "search": {
+    "title": "Find Tournaments",
+    "desc": "Discover and follow live chess tournaments from around the world.",
+    "placeholder": "Search by name or city...",
+    "noResults": "No tournaments found",
+    "viewLive": "View Live",
+    "liveBadge": "● Live Now"
+  },
+  "home": {
+    "subtitle": "Free Swiss Chess Tournament Manager",
+    "heroTitle": "Swiss Performance, Mate Comfort.",
+    "heroDesc": "Free, professional-grade Swiss-system tournament manager. Create players, generate rounds, and share live standings in seconds.",
+    "feat1Title": "Easy Management",
+    "feat1Desc": "Quickly add players, edit ratings, and manage club affiliations with our intuitive interface.",
+    "feat2Title": "Swiss Pairing",
+    "feat2Desc": "Automated Swiss pairing algorithm that balances colors and avoids rematches for fair competition.",
+    "feat3Title": "Live Standings",
+    "feat3Desc": "Public shareable links allow players to check current round pairings and real-time standings on their phones.",
+    "promoTitle": "Everything you need for a successful tournament.",
+    "promo1Title": "Buchholz Tie-break",
+    "promo1Desc": "Automated calculation of Buchholz scores based on opponent performance.",
+    "promo2Title": "Mobile Ready",
+    "promo2Desc": "Responsive design works perfectly on tablets and smartphones during the event.",
+    "promo3Title": "One-Click Exports",
+    "promo3Desc": "Download final standings as PDF for printing or CSV for deep analysis.",
+    "promo4Title": "Privacy First",
+    "promo4Desc": "Data is stored locally in your browser. No account required to get started."
+  },
+  "admin": {
+    "dashboardTitle": "Tournaments",
+    "dashboardDesc": "Manage your active and past events",
+    "noTournaments": "No tournaments yet",
+    "startFirst": "Start by creating your first event",
+    "playerCount": "{{count}} Players",
+    "deleteConfirm": "Are you sure you want to delete this tournament? All data will be lost.",
+    "createForm": {
+      "title": "Create Tournament",
+      "name": "Tournament Name",
+      "location": "Location",
+      "date": "Date",
+      "rounds": "Number of Rounds",
+      "timeControl": "Time Control",
+      "submit": "Create Tournament"
+    }
+  },
+  "tournament": {
+    "tabs": {
+      "info": "Info",
+      "players": "Players",
+      "rounds": "Rounds",
+      "standings": "Standings"
+    },
+    "info": {
+      "roundsCount": "Rounds",
+      "tc": "Time Control",
+      "tiebreak": "Tie-break System",
+      "startRound1": "Start Round 1",
+      "pairingNote": "Pairing algorithm will automatically sort by rating."
+    },
+    "players": {
+      "addTitle": "Add Player",
+      "nameLabel": "Player Name",
+      "ratingLabel": "Rating (Optional)",
+      "clubLabel": "Club (Optional)",
+      "addBtn": "Add Player",
+      "noPlayers": "No players added yet.",
+      "total": "{{count}} players total",
+      "removeConfirm": "Cannot remove players once the tournament has started.",
+      "deletePlayerConfirm": "Remove player?"
+    },
+    "rounds": {
+      "notStarted": "Tournament not started",
+      "startInstruction": "Go to Info to start the first round.",
+      "roundTitle": "Round {{number}}",
+      "nextBtn": "Generate Next Round",
+      "finishBtn": "Finish Tournament",
+      "resultsMissing": "Complete all results before generating next round",
+      "resultsComplete": "All results entered",
+      "bye": "BYE (+1)",
+      "status": {
+        "active": "Active",
+        "completed": "Completed",
+        "locked": "Locked"
+      },
+      "unlock": "Unlock Round",
+      "unlockConfirm": "Unlocking this round may affect standings and future pairings. Are you sure?",
+      "viewPrevious": "View Previous Rounds",
+      "hidePrevious": "Hide Previous Rounds",
+      "lockedDesc": "This round is locked. Pairings and results are read-only."
+    },
+    "standings": {
+        "rank": "#",
+        "player": "Player",
+        "rating": "Rating",
+        "score": "Score",
+        "bh": "BH",
+        "wins": "Wins",
+        "gp": "GP",
+        "exportPdf": "Export PDF",
+        "exportCsv": "Export CSV"
+    },
+    "reports": {
+        "roundResults": "Round Results",
+        "board": "Board",
+        "white": "White",
+        "black": "Black",
+        "result": "Result",
+        "score": "Score",
+        "generatedAt": "Generated on {{date}}",
+        "topStandings": "Top Standings After Round",
+        "printRound": "Print Round",
+        "exportPdf": "Export PDF",
+        "officialReport": "Official Round Report"
+    }
+  }
+}
